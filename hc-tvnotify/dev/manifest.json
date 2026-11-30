@@ -3,8 +3,16 @@
   "appId": "hc-tvnotify",
   "applicationId": "au.housecontrol.tvnotify",
   "channel": "dev",
-  "latestVersion": "0.1.10",
+  "latestVersion": "0.1.11",
   "versions": [
+    {
+      "versionName": "0.1.11",
+      "versionCode": 12,
+      "apkFile": "hc-tvnotify-0.1.11.apk",
+      "sizeBytes": 4696786,
+      "sha256": "sha256:d84b3e34a1ccc663b60ac93b0db745dd431951f52299eed73c49563199349edb",
+      "notes": "Refresh HouseControl TVNotify branding across the Android TV banner, app icon, and main screen."
+    },
     {
       "versionName": "0.1.10",
       "versionCode": 11,
