@@ -3,8 +3,16 @@
   "appId": "hc-tvnotify",
   "applicationId": "au.housecontrol.tvnotify",
   "channel": "dev",
-  "latestVersion": "0.1.11",
+  "latestVersion": "0.1.12",
   "versions": [
+    {
+      "versionName": "0.1.12",
+      "versionCode": 13,
+      "apkFile": "hc-tvnotify-0.1.12.apk",
+      "sizeBytes": 4705145,
+      "sha256": "sha256:deb3b8a9993ecc2b65c010ba10e14cabcb0700c2cca1f01900da1fde81a814e2",
+      "notes": "Prepare the first branch-aware CI release using the shared HouseControl signing key and channel-specific update feeds."
+    },
     {
       "versionName": "0.1.11",
       "versionCode": 12,
