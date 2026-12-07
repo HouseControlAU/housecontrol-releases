@@ -3,8 +3,16 @@
   "appId": "hc-tvnotify",
   "applicationId": "au.housecontrol.tvnotify",
   "channel": "dev",
-  "latestVersion": "0.1.38",
+  "latestVersion": "0.1.39",
   "versions": [
+    {
+      "versionName": "0.1.39",
+      "versionCode": 40,
+      "apkFile": "hc-tvnotify-0.1.39.apk",
+      "sizeBytes": 14144934,
+      "sha256": "sha256:93da7d1f208fd9437282b642372253aa16bf9be99774698beb8a8e626fd8b38a",
+      "notes": "Automated push build; source_commit=7b9b0184e8dce13642bb950b69e3ed928856e4ea"
+    },
     {
       "versionName": "0.1.38",
       "versionCode": 39,
