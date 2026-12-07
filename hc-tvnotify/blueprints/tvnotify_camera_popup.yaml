@@ -1,0 +1,77 @@
+blueprint:
+  name: TVNotify - Show a camera on the TV
+  description: >
+    When the trigger fires, pop the chosen Frigate camera up live on the TV for a while (doorbell,
+    motion, a button...). TVNotify must be monitoring Frigate. Use the camera name exactly as it
+    appears in Frigate (front_door) or its Home Assistant entity (camera.front_door).
+  domain: automation
+  author: HouseControl
+  input:
+    trigger:
+      name: Trigger
+      selector:
+        trigger: {}
+    notify_service:
+      name: TV notify service
+      description: "Shown in TVNotify, e.g. notify.mobile_app_lounge_tv"
+      default: notify.mobile_app_tv
+      selector:
+        text: {}
+    camera:
+      name: Camera
+      description: "Frigate camera name, e.g. front_door"
+      selector:
+        text: {}
+    title:
+      name: Title
+      default: Camera
+      selector:
+        text: {}
+    message:
+      name: Message
+      default: Someone is there
+      selector:
+        text: {}
+    seconds:
+      name: Show for (seconds)
+      default: 20
+      selector:
+        number:
+          min: 5
+          max: 300
+          unit_of_measurement: s
+          mode: slider
+    only_when_tv_on:
+      name: TV media player (optional)
+      description: If set, only show the camera while this player is on, playing, paused or idle.
+      default: ""
+      selector:
+        entity:
+          domain: media_player
+
+mode: single
+max_exceeded: silent
+
+triggers: !input trigger
+
+variables:
+  tv_camera: !input camera
+  tv_title: !input title
+  tv_message: !input message
+  tv_seconds: !input seconds
+  tv_player: !input only_when_tv_on
+
+conditions:
+  - condition: template
+    value_template: >
+      {{ not tv_player or states(tv_player) in ['on', 'playing', 'paused', 'idle'] }}
+
+actions:
+  - action: !input notify_service
+    data:
+      title: "{{ tv_title }}"
+      message: "{{ tv_message }}"
+      data:
+        camera: "{{ tv_camera }}"
+        duration: "{{ tv_seconds | int(20) }}"
+        priority: high
