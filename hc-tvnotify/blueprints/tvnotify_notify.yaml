@@ -1,0 +1,71 @@
+blueprint:
+  name: TVNotify - Send a notification to the TV
+  description: >
+    When the trigger fires, show a message (optionally with a picture) on your TV through TVNotify.
+    Use the service name shown in TVNotify under Settings > Home Assistant > This TV
+    (for example notify.mobile_app_lounge_tv).
+  domain: automation
+  author: HouseControl
+  input:
+    trigger:
+      name: Trigger
+      description: What should send the notification.
+      selector:
+        trigger: {}
+    notify_service:
+      name: TV notify service
+      description: "Shown in TVNotify, e.g. notify.mobile_app_lounge_tv"
+      default: notify.mobile_app_tv
+      selector:
+        text: {}
+    title:
+      name: Title
+      default: Home
+      selector:
+        text: {}
+    message:
+      name: Message
+      default: Something happened
+      selector:
+        text:
+          multiline: true
+    image:
+      name: Picture address (optional)
+      description: "A full URL, or a path on Home Assistant such as /local/snapshot.jpg"
+      default: ""
+      selector:
+        text: {}
+    important:
+      name: Important
+      description: Important messages stay in front of other cards.
+      default: false
+      selector:
+        boolean: {}
+    tag:
+      name: Tag (optional)
+      description: A repeat with the same tag replaces the earlier card instead of stacking.
+      default: ""
+      selector:
+        text: {}
+
+mode: single
+max_exceeded: silent
+
+triggers: !input trigger
+
+variables:
+  tv_title: !input title
+  tv_message: !input message
+  tv_image: !input image
+  tv_important: !input important
+  tv_tag: !input tag
+
+actions:
+  - action: !input notify_service
+    data:
+      title: "{{ tv_title }}"
+      message: "{{ tv_message }}"
+      data:
+        image: "{{ tv_image }}"
+        tag: "{{ tv_tag }}"
+        priority: "{{ 'high' if tv_important else 'normal' }}"
