@@ -7,7 +7,7 @@ Signed apt repository for the `hc-tvnotify` package (the main-TV app for the Hou
 - `install.sh` - one-line installer.
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/HouseControlAU/housecontrol-releases/main/hc-tvnotify-linux/install.sh | sudo sh
+curl -fsSL https://raw.githubusercontent.com/HouseControlAU/housecontrol-releases/main/hc-tvnotify/linux/install.sh | sudo sh
 # dev channel:  ... | sudo HC_CHANNEL=dev sh
 ```
 

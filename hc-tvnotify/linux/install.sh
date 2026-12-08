@@ -1,8 +1,8 @@
 #!/bin/sh
 # One-line installer for the HouseControl Linux TV app (Debian/Ubuntu/Zorin):
-#   curl -fsSL https://raw.githubusercontent.com/HouseControlAU/housecontrol-releases/main/hc-tvnotify-linux/install.sh | sudo sh
+#   curl -fsSL https://raw.githubusercontent.com/HouseControlAU/housecontrol-releases/main/hc-tvnotify/linux/install.sh | sudo sh
 set -eu
-BASE="https://raw.githubusercontent.com/HouseControlAU/housecontrol-releases/main/hc-tvnotify-linux"
+BASE="https://raw.githubusercontent.com/HouseControlAU/housecontrol-releases/main/hc-tvnotify/linux"
 CHANNEL="${HC_CHANNEL:-stable}"
 [ "$(id -u)" = 0 ] || { echo "Run as root (sudo)." >&2; exit 1; }
 apt-get update -qq
