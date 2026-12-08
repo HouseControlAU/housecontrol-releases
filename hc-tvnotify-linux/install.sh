@@ -9,6 +9,10 @@ apt-get update -qq
 apt-get install -y -qq curl ca-certificates
 curl -fsSL "$BASE/housecontrol-archive.gpg" -o /usr/share/keyrings/housecontrol-archive.gpg
 echo "deb [signed-by=/usr/share/keyrings/housecontrol-archive.gpg] $BASE/apt $CHANNEL main" > /etc/apt/sources.list.d/hc-tvnotify.list
+mkdir -p /etc/hc-tvnotify
+if [ ! -f /etc/hc-tvnotify/update.conf ]; then
+  printf 'mode=auto\nchannel=%s\nrepo=%s/apt\n' "$CHANNEL" "$BASE" > /etc/hc-tvnotify/update.conf
+fi
 apt-get update -qq
-apt-get install -y hc-tvnotify
+apt-get install -y -o Dpkg::Options::=--force-confold hc-tvnotify
 echo "TVNotify installed. Log out and in again, or run: hc-tvnotify"
