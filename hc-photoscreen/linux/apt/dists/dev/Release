@@ -1,0 +1,27 @@
+Architectures: amd64 arm64
+Codename: dev
+Components: main
+Date: Wed, 09 Dec 2026 01:20:46 +0000
+Label: HouseControl PhotoScreen
+Origin: HouseControl
+Suite: dev
+MD5Sum:
+ 6ac91b33780c12bc5aa3508f84dc4b0b             1103 main/binary-amd64/Packages
+ 0cef108a888314841d6ada6ab54291df              682 main/binary-amd64/Packages.gz
+ 6ac91b33780c12bc5aa3508f84dc4b0b             1103 main/binary-arm64/Packages
+ 0cef108a888314841d6ada6ab54291df              682 main/binary-arm64/Packages.gz
+SHA1:
+ 60363c9c3e7e2fe35d1d43237733a8c5e5e6b553             1103 main/binary-amd64/Packages
+ 15c6a85ec099dba686df9cd8f97ed361aba57045              682 main/binary-amd64/Packages.gz
+ 60363c9c3e7e2fe35d1d43237733a8c5e5e6b553             1103 main/binary-arm64/Packages
+ 15c6a85ec099dba686df9cd8f97ed361aba57045              682 main/binary-arm64/Packages.gz
+SHA256:
+ ed2336ae0a3906a3f5ad3ff68c751e9a46d4918e382bb095c3d356fa922c0773             1103 main/binary-amd64/Packages
+ 5542d7173986d979b946263cfb34902ba59b2dc4ccc8b4d5d9de78203c257bf8              682 main/binary-amd64/Packages.gz
+ ed2336ae0a3906a3f5ad3ff68c751e9a46d4918e382bb095c3d356fa922c0773             1103 main/binary-arm64/Packages
+ 5542d7173986d979b946263cfb34902ba59b2dc4ccc8b4d5d9de78203c257bf8              682 main/binary-arm64/Packages.gz
+SHA512:
+ b37ce4e20378ed2b26296effd29a9a0371e8fae6188ca46384fc0510c69cf32b224517d31f0462520c826bf6a42f89df803e8156adc94add1ce556826e4ce813             1103 main/binary-amd64/Packages
+ a25a0da0da87fefcb3de7e1c2cef240323223546cce1bb1ca936ebd27726d5d0c211279e305e56d8e8212461c5f9f63306ba2a2abd66d3f5f964a0b5cb3e8137              682 main/binary-amd64/Packages.gz
+ b37ce4e20378ed2b26296effd29a9a0371e8fae6188ca46384fc0510c69cf32b224517d31f0462520c826bf6a42f89df803e8156adc94add1ce556826e4ce813             1103 main/binary-arm64/Packages
+ a25a0da0da87fefcb3de7e1c2cef240323223546cce1bb1ca936ebd27726d5d0c211279e305e56d8e8212461c5f9f63306ba2a2abd66d3f5f964a0b5cb3e8137              682 main/binary-arm64/Packages.gz
