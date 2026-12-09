@@ -138,3 +138,23 @@ Description: HouseControl TVNotify for the main TV
  person-detected popups on top of whatever the TV is showing.
  Counterpart of the Android TV app, for the HouseControl hub's Linux desktop.
 
+Package: hc-tvnotify
+Architecture: all
+Version: 0.1.6~dev5
+Priority: optional
+Section: video
+Maintainer: HouseControl <support@housecontrol.au>
+Installed-Size: 468
+Depends: python3 (>= 3.10), python3-gi, python3-websocket, python3-paho-mqtt, gir1.2-gtk-3.0, gir1.2-webkit2-4.1, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-libav, gstreamer1.0-gtk3, policykit-1 | polkitd, apt
+Filename: pool/dev/main/h/hc-tvnotify/hc-tvnotify_0.1.6~dev5_all.deb
+Size: 109060
+MD5sum: 9800e749c444769c24eaeae5b5db3891
+SHA1: 507a15bbd2649043172b48ff7488873280513e59
+SHA256: c4f737ef1697fa655106947c78d114b462a75eb9c8617a1b1d7e65451b2d21b9
+SHA512: 21bef437e5bb843b450c1dbf0ab1d18b74a8bb8b14bc4e177e1b11a00aa32a56a099ad07202af83ef487966348b93c48f4eeeb561ad45bd42d2048fef946f331
+Homepage: https://housecontrol.au/integrations/tvnotify/
+Description: HouseControl TVNotify for the main TV
+ Home Assistant dashboard, live Frigate cameras, notification cards and
+ person-detected popups on top of whatever the TV is showing.
+ Counterpart of the Android TV app, for the HouseControl hub's Linux desktop.
+
