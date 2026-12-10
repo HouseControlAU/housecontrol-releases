@@ -40,3 +40,24 @@ Description: HouseControl PhotoScreen slideshow screensaver
  place and folder of the photo. Finds the hub on this computer or the network
  and has a settings window matching the PhotoScreen TV app.
 
+Package: hc-photoscreen
+Architecture: all
+Version: 0.2.1
+Priority: optional
+Section: graphics
+Maintainer: HouseControl <support@housecontrol.au>
+Installed-Size: 392
+Depends: python3 (>= 3.10), python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-3.0, gir1.2-gdkpixbuf-2.0, gir1.2-pango-1.0, libglib2.0-bin, apt (>= 2.2), ca-certificates, pkexec
+Filename: pool/dev/main/h/hc-photoscreen/hc-photoscreen_0.2.1_all.deb
+Size: 64608
+MD5sum: a81dceb338a59581c5c7a18e0d8898e7
+SHA1: c08a85733a6a727607bdd5ea8430d9e6a5c55c71
+SHA256: 5f2f5fd02b305f782267127d3b4872a102876b6801b0d85cba2e57da910b25c4
+SHA512: 7a78a638c475e6cd03f711efb672539ff054ac5893241128f56da35f6f21f0461f54c33b60363174ef86f0940fc47930f59f3574f2743ec5c566fcaec2c3dc96
+Homepage: https://housecontrol.au/integrations/photoscreen/
+Description: HouseControl PhotoScreen slideshow screensaver
+ Plays your HouseControl photo hub as a screensaver on this computer after it
+ has been idle: each photo fades in with a slow drift, with the clock, date,
+ place and folder of the photo. Finds the hub on this computer or the network
+ and has a settings window matching the PhotoScreen TV app.
+
