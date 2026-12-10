@@ -100,6 +100,26 @@ Description: HouseControl TVNotify for the main TV
 
 Package: hc-tvnotify
 Architecture: all
+Version: 0.1.14
+Priority: optional
+Section: video
+Maintainer: HouseControl <support@housecontrol.au>
+Installed-Size: 516
+Depends: python3 (>= 3.10), python3-gi, python3-websocket, python3-paho-mqtt, gir1.2-gtk-3.0, gir1.2-webkit2-4.1, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-libav, gstreamer1.0-gtk3, policykit-1 | polkitd, apt
+Filename: pool/dev/main/h/hc-tvnotify/hc-tvnotify_0.1.14_all.deb
+Size: 124336
+MD5sum: 12939b46bf44d708f8043e4eec6e1e63
+SHA1: e5a0e32c32b4a893f57c4c13b7db55319113bcc8
+SHA256: abfe6058dc0cc72ae6eaa684f3e7eb8c49a903bf9626bf52f6bc1a876b502a18
+SHA512: 07c7f486baab293c0152abbffccee6dc6cc9ff01008fc373a8a913b430105e62a81ff8599570ee46413240d021574b4501e0169e3c175a921f7a22cc16967384
+Homepage: https://housecontrol.au/integrations/tvnotify/
+Description: HouseControl TVNotify for the main TV
+ Home Assistant dashboard, live Frigate cameras, notification cards and
+ person-detected popups on top of whatever the TV is showing.
+ Counterpart of the Android TV app, for the HouseControl hub's Linux desktop.
+
+Package: hc-tvnotify
+Architecture: all
 Version: 0.1.1
 Priority: optional
 Section: video
