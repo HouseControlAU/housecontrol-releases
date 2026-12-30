@@ -3,8 +3,16 @@
   "appId": "hc-photoscreen",
   "applicationId": "au.housecontrol.photoscreen",
   "channel": "dev",
-  "latestVersion": "1.0.24",
+  "latestVersion": "1.0.25",
   "versions": [
+    {
+      "versionName": "1.0.25",
+      "versionCode": 26,
+      "apkFile": "hc-photoscreen-1.0.25.apk",
+      "sizeBytes": 10962971,
+      "sha256": "sha256:012bb44a7550a0de4c4a1715e00e35cdadd71832bc5d0649eb4c0d3ed8516263",
+      "notes": "Automated build from dev branch (653e231)."
+    },
     {
       "versionName": "1.0.24",
       "versionCode": 25,
